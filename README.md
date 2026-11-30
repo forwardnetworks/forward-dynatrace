@@ -1,3 +1,10 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/forward-labs.svg">
+    <img src="docs/brand/forward-labs-light.svg" alt="Forward Labs" width="260">
+  </picture>
+</p>
+
 # Forward for Dynatrace
 
 [![CI](https://github.com/forwardnetworks/forward-dynatrace/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/forwardnetworks/forward-dynatrace/actions/workflows/ci.yml)
